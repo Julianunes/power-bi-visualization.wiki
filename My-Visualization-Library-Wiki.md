@@ -40,6 +40,7 @@ pip install my-visualization-lib==1.0
 2. **Load your dataset and create visualizations**:
 
     factory = VisualizationFactory(dataset)
+
     factory.create_age_distribution_visualization()
     factory.create_cholesterol_comparison_visualization()
 
