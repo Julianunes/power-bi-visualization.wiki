@@ -34,14 +34,14 @@ pip install my-visualization-lib==1.0
 
 1. **Import the library in your Python script**:
 
-    # from my_visualization_lib import VisualizationFactory
+    from my_visualization_lib import VisualizationFactory
 
 
 2. **Load your dataset and create visualizations**:
 
-    #factory = VisualizationFactory(dataset)
-    #factory.create_age_distribution_visualization()
-    #factory.create_cholesterol_comparison_visualization()
+    factory = VisualizationFactory(dataset)
+    factory.create_age_distribution_visualization()
+    factory.create_cholesterol_comparison_visualization()
 
 
 ## Modules
