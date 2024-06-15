@@ -25,9 +25,9 @@ The library is in its initial release phase. It includes basic functionality for
 
 ### Installation
 
-## Install the library via pip:
+Install the library via pip:
 
-# pip install my-visualization-lib==1.0
+pip install my-visualization-lib==1.0
 
 
 ### Usage
